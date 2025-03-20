@@ -7,7 +7,7 @@ CloudDiaはFetch APIを使用して時刻表ファイルを取得するため、
 CloudDiaでは、以下のURL形式で時刻表ファイルを開くことができます。
 
 ```
-https://clouddia.01397.dev/clouddia/?url=<時刻表ファイルのURL>
+https://clouddia.app/?url=<時刻表ファイルのURL>
 ```
 
 `<時刻表ファイルのURL>` の部分に公開された時刻表ファイル（`.oud` または `.oud2`）のURLを指定してください。
@@ -18,7 +18,7 @@ https://clouddia.01397.dev/clouddia/?url=<時刻表ファイルのURL>
 CloudDiaからのリクエストを許可するには、時刻表ファイルを提供するサーバーのHTTPレスポンスヘッダーに以下を設定してください。
 
 ```
-Access-Control-Allow-Origin: https://clouddia.01397.dev
+Access-Control-Allow-Origin: https://clouddia.app
 ```
 
 すべてのオリジンからのリクエストを許可する場合は、以下のように設定できます。
